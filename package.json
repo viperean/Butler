@@ -15,6 +15,6 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@anthropic-ai/sdk": "1.17.0"
+    "@anthropic-ai/sdk": "1.18.0"
   }
 }
